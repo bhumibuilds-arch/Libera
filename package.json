@@ -1,0 +1,37 @@
+{
+  "name": "libera-library-modernization",
+  "version": "1.0.0",
+  "description": "Libera — Modernized Library Management System with Graftcode Hypertube Gateway & Monolith baseline",
+  "main": "src/services/modules.cjs",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "node --test tests/modernization.test.js",
+    "gateway": "node scripts/run-gateway.js",
+    "gateway:native": "bin\\gg.exe package.json --port 8080 --httpPort 8081 --GV 1 --projectKey bhumiarora:eyJhbGciOiJSUzI1NiIsImtpZCI6IjAxYTIyNmMxLTc2ZTUtNzBkMS05MTdlLWE2YjMxMGI4OWRlOSIsInR5cCI6IkpXVCJ9.eyJwaWQiOiIwMWEyMjZjMC1iM2NmLTc1ZmYtYjI1OS1lYzA5NzhkMWUxYzkiLCJraWQiOiIwMWEyMjZjMS03NmU1LTcwZDEtOTE3ZS1hNmIzMTBiODlkZTkiLCJpYXQiOjE3OTU5NDY1NDIsImV4cCI6MjUzNDAyMzAwNzk5LCJpc3MiOiJncmFmdGNvZGUtZ2F0ZXdheSIsImF1ZCI6ImdyYWZ0Y29kZS1hcGkifQ.LHHwoeKFyBLrekIx7X98rudDdQnApR0gkqeTaoVHYn1jvKBYrX9nhO-JplqB9IutCC7TbRkaCKB2_A2NxxLc63G75G7Y7c9lyThZaMxKJGgApOZoTY5CpxrXcLXZi_7Hmj6twBUnQ19L0nQb-GZuGha7_6LYtAVnXWpAmWPbqdxM3vsahMrMQar2ZFaayB_cLmZowLexXZgqlsQK7PN1dXwggrD-kemaFBbN9Eo3h5OKKIkWKW1KbbS7-8tTKPthj1DpedQNzbT6upoPF2tadI2yZYJRHmHSdDC9C2SMTBTBXpUEbS3aeh7Mjr90R4nNkUN_Zm6otX1r6mQWfe9L1Q"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "dotenv": "^16.4.7",
+    "graftcode-context": "1.1.0",
+    "hypertube-nodejs-sdk": "3.2.1",
+    "lucide-react": "^0.468.0",
+    "next": "14.2.24",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.5.5",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/ws": "^8.5.13",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3"
+  }
+}
