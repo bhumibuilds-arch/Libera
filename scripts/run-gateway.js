@@ -34,6 +34,10 @@ const wss = new WebSocket.Server({ port: WS_PORT }, () => {
   console.log(`[Graftcode Gateway] Hypertube WebSocket listener online on port ${WS_PORT}`);
 });
 
+wss.on('error', (err) => {
+  console.error('[Graftcode Gateway Server Error]:', err.message);
+});
+
 wss.on('connection', (ws, req) => {
   const clientIp = req.socket.remoteAddress;
 
@@ -215,6 +219,10 @@ const httpServer = http.createServer((req, res) => {
 
   res.writeHead(404, { 'Content-Type': 'text/plain' });
   res.end('Not Found');
+});
+
+httpServer.on('error', (err) => {
+  console.error('[Graftcode Vision HTTP Error]:', err.message);
 });
 
 httpServer.listen(HTTP_PORT, () => {
